@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Invitación Especial</title>
+    <style>
+        body {
+            background-color: #fce4ec;
+            text-align: center;
+            font-family: Arial;
+            margin-top: 100px;
+        }
+        h1 {
+            color: #c2185b;
+        }
+        button {
+            padding: 15px 30px;
+            margin: 20px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .si {
+            background-color: #4caf50;
+            color: white;
+        }
+        .no {
+            background-color: #f44336;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎉 Estás Invitado 🎉</h1>
+    <p>¿Confirmas tu asistencia?</p>
+
+    <button class="si" onclick="confirmarSi()">Sí asistiré</button>
+    <button class="no" onclick="confirmarNo()">No podré asistir</button>
+
+    <script>
+        function confirmarSi() {
+            alert("🎊 Gracias por confirmar tu asistencia!");
+        }
+
+        function confirmarNo() {
+            alert("😢 Gracias por avisar.");
+        }
+    </script>
+
+</body>
+</html>
